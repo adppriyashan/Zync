@@ -1,4 +1,5 @@
 source 'https://github.com/tuya/tuya-pod-specs.git'
+source 'https://github.com/tuya/tuya-private-specs.git'
 source 'https://cdn.cocoapods.org/'
 
 platform :ios, '13.0'
